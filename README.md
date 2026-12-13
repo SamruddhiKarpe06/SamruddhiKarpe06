@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Samruddhi Karpe 👋
 
-<!--
-**SamruddhiKarpe06/SamruddhiKarpe06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Explore My Latest Software Engineering Projects
 
-Here are some ideas to get you started:
+If you reached this profile through an earlier resume or application, you can find my latest projects and development activity here:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+👉 **[Visit my primary GitHub profile – samruddhik06](https://github.com/samruddhik06)**
+
+My primary account contains my current software engineering projects, full-stack applications, and AI-powered developer tools.
+
+### Earlier Project
+
+- [AI-Powered-Personal-Finance-Coach](https://github.com/SamruddhiKarpe06/AI-Powered-Personal-Finance-Coach)
+
+Thank you for visiting!
 -->
